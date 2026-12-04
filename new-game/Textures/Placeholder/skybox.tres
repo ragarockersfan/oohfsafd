@@ -1,0 +1,7 @@
+[gd_resource type="PanoramaSkyMaterial" load_steps=2 format=3 uid="uid://c7lkka243auj6"]
+
+[ext_resource type="Texture2D" uid="uid://bu504owjdn6nf" path="res://Textures/Placeholder/1.jpg" id="1_4cut2"]
+
+[resource]
+panorama = ExtResource("1_4cut2")
+energy_multiplier = 31.53

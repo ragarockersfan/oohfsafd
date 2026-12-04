@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bfex6j4psov2m"]
+
+[ext_resource type="Texture2D" uid="uid://c2q8qll2f04bl" path="res://Textures/Placeholder/Skjermbilde 2026-09-09 091233.png" id="1_fistt"]
+
+[resource]
+diffuse_mode = 3
+specular_mode = 1
+disable_fog = true
+albedo_color = Color(0.65272886, 0.63941514, 0.41732296, 1)
+albedo_texture = ExtResource("1_fistt")
+metallic = 0.86
+metallic_specular = 0.86
+metallic_texture_channel = 1
+rim_enabled = true
+rim = 0.91
+rim_tint = 1.0
+texture_filter = 0

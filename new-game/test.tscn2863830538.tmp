@@ -1,0 +1,46 @@
+[gd_scene load_steps=6 format=3 uid="uid://daovithn5tmgl"]
+
+[ext_resource type="Script" uid="uid://dljpgdbfp1mtq" path="res://player.gd" id="1_37kl0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mf4mk"]
+size = Vector3(100, 0.2, 100)
+
+[sub_resource type="BoxMesh" id="BoxMesh_37kl0"]
+size = Vector3(100, 0.2, 100)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mf4mk"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_37kl0"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="AREA" type="Node3D" parent="."]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="AREA"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AREA/StaticBody3D"]
+shape = SubResource("BoxShape3D_mf4mk")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="AREA/StaticBody3D/CollisionShape3D"]
+mesh = SubResource("BoxMesh_37kl0")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.97533077, 0.2207485, 0, -0.2207485, 0.97533077, 0.03181927, 4.3868833, 7.9044456)
+near = 0.001
+
+[node name="PLAYER" type="RigidBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9169354, 0)
+axis_lock_angular_x = true
+axis_lock_angular_y = true
+axis_lock_angular_z = true
+constant_force = Vector3(0, -1, 0)
+script = ExtResource("1_37kl0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PLAYER"]
+shape = SubResource("CapsuleShape3D_mf4mk")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="PLAYER/CollisionShape3D"]
+mesh = SubResource("CapsuleMesh_37kl0")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.20757023, -0.66184455, 0.7203307, 0, 0.7363688, 0.6765804, -0.9782201, -0.14043795, 0.15284823, 0, 1.9169354, 3.0719755)
